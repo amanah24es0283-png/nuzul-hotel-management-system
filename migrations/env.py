@@ -9,6 +9,7 @@ from app.models.guests import Guest
 from app.models.reservations import Reservation
 from app.models.reservation_rooms import ReservationRoom
 from app.models.payments import Payment
+from app.models.invoices import Invoice
 from dotenv import load_dotenv
 import os
 
