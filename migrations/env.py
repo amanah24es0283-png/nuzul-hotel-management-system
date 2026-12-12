@@ -7,6 +7,7 @@ from app.models.users import User, Role, UserRole
 from app.models.rooms import RoomType, Room, MeetingHall
 from app.models.guests import Guest
 from app.models.reservations import Reservation
+from app.models.reservation_rooms import ReservationRoom
 from dotenv import load_dotenv
 import os
 
