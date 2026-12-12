@@ -12,6 +12,7 @@ from app.models.payments import Payment
 from app.models.invoices import Invoice
 from app.models.invoice_items import InvoiceItem
 from app.models.meeting_reservations import MeetingReservation
+from app.models.housekeeping import HousekeepingTask
 from dotenv import load_dotenv
 import os
 
