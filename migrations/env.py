@@ -2,6 +2,8 @@ from logging.config import fileConfig
 from sqlalchemy import engine_from_config, pool
 from alembic import context
 from app.core.database import Base
+from app.models.entities import Tenant, Hotel, Branch
+from app.models.users import User, Role, UserRole
 from dotenv import load_dotenv
 import os
 
