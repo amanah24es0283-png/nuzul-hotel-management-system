@@ -27,6 +27,7 @@ config.set_main_option(
     os.getenv("DATABASE_URL", "postgresql+psycopg:///nuzul_db")
 )
 
+from app.models.audit_logs import AuditLog
 target_metadata = Base.metadata
 
 def run_migrations_offline():
