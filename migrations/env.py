@@ -6,6 +6,7 @@ from app.models.entities import Tenant, Hotel, Branch
 from app.models.users import User, Role, UserRole
 from app.models.rooms import RoomType, Room, MeetingHall
 from app.models.guests import Guest
+from app.models.reservations import Reservation
 from dotenv import load_dotenv
 import os
 
